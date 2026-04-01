@@ -22,14 +22,14 @@ The goal is to transform raw transactional data into a high-quality, structured 
 
 ```
 financecore-transactions-analysis/
-│
 ├── data/
-│   ├── brut /                # Original dataset
-│   ├── processed/          # Cleaned dataset
-│
-├── notebooks/              # Analysis and exploration
-├── docs/                   # Project documentation
-└── README.md
+│   ├── brut/
+│   └── processed/
+├── docs/
+│   └── decisions.md         
+├── notebooks/
+│   └── data_cleaning.ipynb  
+└── requirements.txt         
 ```
 
 ## Key Features
